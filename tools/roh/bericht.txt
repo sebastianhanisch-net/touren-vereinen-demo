@@ -1,0 +1,380 @@
+
+=================== n = 100: 60 Karten, Zufalls-Seeds 100000 bis 100011, ohne bewiesenes Optimum: 0
+
+--- abstieg:2: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.01, Löser Median 0.01, größte 0.14
+    Kanten je Ort 1.25, Kanten der Bezugstour dabei 89.43 %, ganz dabei 1/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 6.178 %  größte 60.612 %  über 0,5 % auf 57
+    Lücke beste Einzeltour  Mittel 6.367 %  größte 60.612 %  über 0,5 % auf 57
+    Lücke Suche Zeit        Mittel 0.608 %  größte 3.978 %  über 0,5 % auf 26
+    Lücke Suche Züge        Mittel 1.786 %  größte 10.988 %  über 0,5 % auf 48
+    gegen beste Einzeltour                Median +0.000  Mittel +0.189 ± 0.060  kürzer/gleich/länger 23/37/0  p 2.4e-07  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median -1.971  Mittel -5.570 ± 1.232  kürzer/gleich/länger 1/2/57  p 4.1e-16  -> gegner
+    gegen eine Suche, gleiche Züge        Median -1.311  Mittel -4.391 ± 1.122  kürzer/gleich/länger 12/1/47  p 5.1e-06  -> gegner
+    Zerlegung (gleiche Zeit): Neustarten -5.759, Vereinen +0.189; beste von k kürzer als die Suche 1, gleich 2, länger 57, Mittel -5.759 ± 1.245
+    beide am Bezug: 1; vereint strikt kürzer als beste Einzeltour: 23; länger: 0
+
+--- abstieg:5: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.01, Löser Median 0.03, größte 0.50
+    Kanten je Ort 1.57, Kanten der Bezugstour dabei 97.10 %, ganz dabei 12/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 1.650 %  größte 22.393 %  über 0,5 % auf 32
+    Lücke beste Einzeltour  Mittel 3.158 %  größte 35.386 %  über 0,5 % auf 56
+    Lücke Suche Zeit        Mittel 0.293 %  größte 2.596 %  über 0,5 % auf 12
+    Lücke Suche Züge        Mittel 0.786 %  größte 9.607 %  über 0,5 % auf 28
+    gegen beste Einzeltour                Median +0.829  Mittel +1.507 ± 0.288  kürzer/gleich/länger 53/7/0  p 2.2e-16  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median -0.447  Mittel -1.357 ± 0.468  kürzer/gleich/länger 10/7/43  p 5.6e-06  -> gegner
+    gegen eine Suche, gleiche Züge        Median -0.008  Mittel -0.864 ± 0.368  kürzer/gleich/länger 22/8/30  p 0.33  -> gegner
+    Zerlegung (gleiche Zeit): Neustarten -2.865, Vereinen +1.507; beste von k kürzer als die Suche 1, gleich 1, länger 58, Mittel -2.865 ± 0.648
+    beide am Bezug: 6; vereint strikt kürzer als beste Einzeltour: 53; länger: 0
+
+--- abstieg:10: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.03, Löser Median 0.03, größte 2.31
+    Kanten je Ort 1.80, Kanten der Bezugstour dabei 98.85 %, ganz dabei 28/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 0.425 %  größte 9.981 %  über 0,5 % auf 11
+    Lücke beste Einzeltour  Mittel 2.315 %  größte 15.682 %  über 0,5 % auf 50
+    Lücke Suche Zeit        Mittel 0.256 %  größte 2.596 %  über 0,5 % auf 10
+    Lücke Suche Züge        Mittel 0.392 %  größte 2.596 %  über 0,5 % auf 17
+    gegen beste Einzeltour                Median +0.983  Mittel +1.890 ± 0.321  kürzer/gleich/länger 55/5/0  p 5.6e-17  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.000  Mittel -0.169 ± 0.184  kürzer/gleich/länger 18/21/21  p 0.75  -> offen
+    gegen eine Suche, gleiche Züge        Median +0.000  Mittel -0.033 ± 0.186  kürzer/gleich/länger 29/14/17  p 0.1  -> offen
+    Zerlegung (gleiche Zeit): Neustarten -2.059, Vereinen +1.890; beste von k kürzer als die Suche 2, gleich 3, länger 55, Mittel -2.059 ± 0.391
+    beide am Bezug: 18; vereint strikt kürzer als beste Einzeltour: 55; länger: 0
+
+--- kurz:2: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.03, Löser Median 0.00, größte 0.02
+    Kanten je Ort 1.11, Kanten der Bezugstour dabei 95.93 %, ganz dabei 28/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 1
+    Lücke vereint           Mittel 0.302 %  größte 5.598 %  über 0,5 % auf 8
+    Lücke beste Einzeltour  Mittel 0.345 %  größte 5.598 %  über 0,5 % auf 10
+    Lücke Suche Zeit        Mittel 0.282 %  größte 2.596 %  über 0,5 % auf 10
+    Lücke Suche Züge        Mittel 0.357 %  größte 2.596 %  über 0,5 % auf 16
+    gegen beste Einzeltour                Median +0.000  Mittel +0.043 ± 0.017  kürzer/gleich/länger 13/47/0  p 0.00024  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.000  Mittel -0.021 ± 0.115  kürzer/gleich/länger 17/26/17  p 1  -> offen
+    gegen eine Suche, gleiche Züge        Median +0.000  Mittel +0.055 ± 0.120  kürzer/gleich/länger 23/22/15  p 0.26  -> offen
+    Zerlegung (gleiche Zeit): Neustarten -0.064, Vereinen +0.043; beste von k kürzer als die Suche 15, gleich 22, länger 23, Mittel -0.064 ± 0.113
+    beide am Bezug: 22; vereint strikt kürzer als beste Einzeltour: 13; länger: 0
+
+--- kurz:5: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.08, Löser Median 0.01, größte 0.08
+    Kanten je Ort 1.23, Kanten der Bezugstour dabei 99.28 %, ganz dabei 45/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 0.041 %  größte 0.618 %  über 0,5 % auf 2
+    Lücke beste Einzeltour  Mittel 0.072 %  größte 1.016 %  über 0,5 % auf 2
+    Lücke Suche Zeit        Mittel 0.180 %  größte 2.596 %  über 0,5 % auf 7
+    Lücke Suche Züge        Mittel 0.190 %  größte 2.596 %  über 0,5 % auf 7
+    gegen beste Einzeltour                Median +0.000  Mittel +0.031 ± 0.010  kürzer/gleich/länger 18/42/0  p 7.6e-06  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.000  Mittel +0.139 ± 0.061  kürzer/gleich/länger 16/37/7  p 0.093  -> vereinen
+    gegen eine Suche, gleiche Züge        Median +0.000  Mittel +0.149 ± 0.062  kürzer/gleich/länger 17/36/7  p 0.064  -> vereinen
+    Zerlegung (gleiche Zeit): Neustarten +0.108, Vereinen +0.031; beste von k kürzer als die Suche 13, gleich 32, länger 15, Mittel +0.108 ± 0.060
+    beide am Bezug: 36; vereint strikt kürzer als beste Einzeltour: 18; länger: 0
+
+--- kurz:10: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.16, Löser Median 0.02, größte 0.17
+    Kanten je Ort 1.33, Kanten der Bezugstour dabei 99.75 %, ganz dabei 55/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 0.007 %  größte 0.158 %  über 0,5 % auf 0
+    Lücke beste Einzeltour  Mittel 0.030 %  größte 0.275 %  über 0,5 % auf 0
+    Lücke Suche Zeit        Mittel 0.086 %  größte 2.486 %  über 0,5 % auf 4
+    Lücke Suche Züge        Mittel 0.086 %  größte 2.486 %  über 0,5 % auf 4
+    gegen beste Einzeltour                Median +0.000  Mittel +0.023 ± 0.007  kürzer/gleich/länger 17/43/0  p 1.5e-05  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.000  Mittel +0.079 ± 0.044  kürzer/gleich/länger 9/49/2  p 0.065  -> offen
+    gegen eine Suche, gleiche Züge        Median +0.000  Mittel +0.079 ± 0.044  kürzer/gleich/länger 10/48/2  p 0.039  -> offen
+    Zerlegung (gleiche Zeit): Neustarten +0.056, Vereinen +0.023; beste von k kürzer als die Suche 8, gleich 38, länger 14, Mittel +0.056 ± 0.045
+    beide am Bezug: 47; vereint strikt kürzer als beste Einzeltour: 17; länger: 0
+
+--- lang:2: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.15, Löser Median 0.00, größte 0.01
+    Kanten je Ort 1.05, Kanten der Bezugstour dabei 97.98 %, ganz dabei 47/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 2
+    Lücke vereint           Mittel 0.066 %  größte 2.486 %  über 0,5 % auf 2
+    Lücke beste Einzeltour  Mittel 0.068 %  größte 2.486 %  über 0,5 % auf 2
+    Lücke Suche Zeit        Mittel 0.094 %  größte 2.486 %  über 0,5 % auf 4
+    Lücke Suche Züge        Mittel 0.094 %  größte 2.486 %  über 0,5 % auf 4
+    gegen beste Einzeltour                Median +0.000  Mittel +0.002 ± 0.001  kürzer/gleich/länger 4/56/0  p 0.12  -> offen
+    gegen eine Suche, gleiche Zeit        Median +0.000  Mittel +0.028 ± 0.018  kürzer/gleich/länger 10/43/7  p 0.63  -> offen
+    gegen eine Suche, gleiche Züge        Median +0.000  Mittel +0.028 ± 0.018  kürzer/gleich/länger 10/43/7  p 0.63  -> offen
+    Zerlegung (gleiche Zeit): Neustarten +0.026, Vereinen +0.002; beste von k kürzer als die Suche 8, gleich 43, länger 9, Mittel +0.026 ± 0.018
+    beide am Bezug: 40; vereint strikt kürzer als beste Einzeltour: 4; länger: 0
+
+--- lang:5: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.36, Löser Median 0.00, größte 0.03
+    Kanten je Ort 1.09, Kanten der Bezugstour dabei 99.58 %, ganz dabei 54/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 2
+    Lücke vereint           Mittel 0.007 %  größte 0.162 %  über 0,5 % auf 0
+    Lücke beste Einzeltour  Mittel 0.007 %  größte 0.162 %  über 0,5 % auf 0
+    Lücke Suche Zeit        Mittel 0.075 %  größte 2.486 %  über 0,5 % auf 3
+    Lücke Suche Züge        Mittel 0.075 %  größte 2.486 %  über 0,5 % auf 3
+    gegen beste Einzeltour                Median +0.000  Mittel +0.001 ± 0.001  kürzer/gleich/länger 1/59/0  p 1  -> offen
+    gegen eine Suche, gleiche Zeit        Median +0.000  Mittel +0.068 ± 0.044  kürzer/gleich/länger 10/47/3  p 0.092  -> offen
+    gegen eine Suche, gleiche Züge        Median +0.000  Mittel +0.068 ± 0.044  kürzer/gleich/länger 10/47/3  p 0.092  -> offen
+    Zerlegung (gleiche Zeit): Neustarten +0.067, Vereinen +0.001; beste von k kürzer als die Suche 9, gleich 48, länger 3, Mittel +0.067 ± 0.044
+    beide am Bezug: 47; vereint strikt kürzer als beste Einzeltour: 1; länger: 0
+
+--- lang:10: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.72, Löser Median 0.00, größte 0.07
+    Kanten je Ort 1.13, Kanten der Bezugstour dabei 99.88 %, ganz dabei 59/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 0.003 %  größte 0.158 %  über 0,5 % auf 0
+    Lücke beste Einzeltour  Mittel 0.005 %  größte 0.162 %  über 0,5 % auf 0
+    Lücke Suche Zeit        Mittel 0.028 %  größte 0.665 %  über 0,5 % auf 2
+    Lücke Suche Züge        Mittel 0.027 %  größte 0.665 %  über 0,5 % auf 2
+    gegen beste Einzeltour                Median +0.000  Mittel +0.002 ± 0.002  kürzer/gleich/länger 2/58/0  p 0.5  -> offen
+    gegen eine Suche, gleiche Zeit        Median +0.000  Mittel +0.026 ± 0.015  kürzer/gleich/länger 8/51/1  p 0.039  -> offen
+    gegen eine Suche, gleiche Züge        Median +0.000  Mittel +0.025 ± 0.015  kürzer/gleich/länger 7/52/1  p 0.07  -> offen
+    Zerlegung (gleiche Zeit): Neustarten +0.023, Vereinen +0.002; beste von k kürzer als die Suche 8, gleich 50, länger 2, Mittel +0.023 ± 0.015
+    beide am Bezug: 51; vereint strikt kürzer als beste Einzeltour: 2; länger: 0
+  Familie gleich      lang:10    Zeit: Median +0.000 Mittel +0.000 ± 0.000 0/12/0 | Züge: Median +0.000 Mittel +0.000 ± 0.000 0/12/0 | vereint Lücke 0.000 % Suche 0.000 %
+  Familie gleich      kurz:10    Zeit: Median +0.000 Mittel +0.021 ± 0.021 1/11/0 | Züge: Median +0.000 Mittel +0.021 ± 0.021 1/11/0 | vereint Lücke 0.000 % Suche 0.021 %
+  Familie gleich      abstieg:10 Zeit: Median -0.125 Mittel -0.031 ± 0.233 4/2/6 | Züge: Median -0.090 Mittel +0.141 ± 0.210 4/2/6 | vereint Lücke 0.308 % Suche 0.277 %
+  Familie gleich      abstieg:5  Zeit: Median -0.707 Mittel -0.671 ± 0.233 2/0/10 | Züge: Median -0.420 Mittel -0.370 ± 0.227 2/2/8 | vereint Lücke 0.951 % Suche 0.280 %
+  Familie cluster     lang:10    Zeit: Median +0.000 Mittel +0.000 ± 0.000 0/12/0 | Züge: Median +0.000 Mittel +0.000 ± 0.000 0/12/0 | vereint Lücke 0.000 % Suche 0.000 %
+  Familie cluster     kurz:10    Zeit: Median +0.000 Mittel +0.052 ± 0.052 1/11/0 | Züge: Median +0.000 Mittel +0.052 ± 0.052 2/10/0 | vereint Lücke 0.000 % Suche 0.052 %
+  Familie cluster     abstieg:10 Zeit: Median +0.000 Mittel -0.118 ± 0.141 2/6/4 | Züge: Median +0.045 Mittel +0.091 ± 0.151 6/2/4 | vereint Lücke 0.221 % Suche 0.103 %
+  Familie cluster     abstieg:5  Zeit: Median -0.534 Mittel -0.772 ± 0.428 2/2/8 | Züge: Median -0.292 Mittel -0.499 ± 0.365 3/1/8 | vereint Lücke 0.960 % Suche 0.188 %
+  Familie cluster_eng lang:10    Zeit: Median +0.000 Mittel +0.001 ± 0.001 1/11/0 | Züge: Median +0.000 Mittel +0.001 ± 0.001 1/11/0 | vereint Lücke 0.000 % Suche 0.001 %
+  Familie cluster_eng kurz:10    Zeit: Median +0.000 Mittel +0.207 ± 0.207 1/11/0 | Züge: Median +0.000 Mittel +0.207 ± 0.207 1/11/0 | vereint Lücke 0.004 % Suche 0.211 %
+  Familie cluster_eng abstieg:10 Zeit: Median +0.000 Mittel -0.613 ± 0.881 4/4/4 | Züge: Median +0.011 Mittel -0.590 ± 0.881 6/3/3 | vereint Lücke 1.249 % Suche 0.636 %
+  Familie cluster_eng abstieg:5  Zeit: Median -1.334 Mittel -4.889 ± 2.030 1/1/10 | Züge: Median -0.771 Mittel -3.571 ± 1.560 3/1/8 | vereint Lücke 5.526 % Suche 0.637 %
+  Familie gitter      lang:10    Zeit: Median +0.020 Mittel +0.081 ± 0.058 6/5/1 | Züge: Median +0.000 Mittel +0.076 ± 0.059 5/6/1 | vereint Lücke 0.013 % Suche 0.095 %
+  Familie gitter      kurz:10    Zeit: Median +0.000 Mittel +0.068 ± 0.050 5/5/2 | Züge: Median +0.000 Mittel +0.070 ± 0.050 5/5/2 | vereint Lücke 0.031 % Suche 0.099 %
+  Familie gitter      abstieg:10 Zeit: Median +0.030 Mittel +0.031 ± 0.067 6/3/3 | Züge: Median +0.249 Mittel +0.261 ± 0.068 10/2/0 | vereint Lücke 0.099 % Suche 0.130 %
+  Familie gitter      abstieg:5  Zeit: Median -0.160 Mittel -0.109 ± 0.108 3/0/9 | Züge: Median +0.229 Mittel +0.256 ± 0.080 10/1/1 | vereint Lücke 0.291 % Suche 0.182 %
+  Familie netz        lang:10    Zeit: Median +0.000 Mittel +0.045 ± 0.045 1/11/0 | Züge: Median +0.000 Mittel +0.045 ± 0.045 1/11/0 | vereint Lücke 0.000 % Suche 0.045 %
+  Familie netz        kurz:10    Zeit: Median +0.000 Mittel +0.045 ± 0.045 1/11/0 | Züge: Median +0.000 Mittel +0.045 ± 0.045 1/11/0 | vereint Lücke 0.000 % Suche 0.045 %
+  Familie netz        abstieg:10 Zeit: Median +0.000 Mittel -0.114 ± 0.183 2/6/4 | Züge: Median +0.000 Mittel -0.071 ± 0.193 3/5/4 | vereint Lücke 0.248 % Suche 0.134 %
+  Familie netz        abstieg:5  Zeit: Median -0.023 Mittel -0.345 ± 0.253 2/4/6 | Züge: Median +0.000 Mittel -0.137 ± 0.370 4/3/5 | vereint Lücke 0.522 % Suche 0.177 %
+
+=================== n = 200: 60 Karten, Zufalls-Seeds 100000 bis 100011, ohne bewiesenes Optimum: 2
+
+--- abstieg:2: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.01, Löser Median 0.03, größte 0.09
+    Kanten je Ort 1.25, Kanten der Bezugstour dabei 88.14 %, ganz dabei 0/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 8.870 %  größte 38.317 %  über 0,5 % auf 60
+    Lücke beste Einzeltour  Mittel 9.376 %  größte 38.467 %  über 0,5 % auf 60
+    Lücke Suche Zeit        Mittel 1.127 %  größte 18.940 %  über 0,5 % auf 28
+    Lücke Suche Züge        Mittel 2.670 %  größte 24.362 %  über 0,5 % auf 52
+    gegen beste Einzeltour                Median +0.173  Mittel +0.506 ± 0.156  kürzer/gleich/länger 44/16/0  p 1.1e-13  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median -3.680  Mittel -7.742 ± 1.391  kürzer/gleich/länger 2/0/58  p 3.2e-15  -> gegner
+    gegen eine Suche, gleiche Züge        Median -1.901  Mittel -6.199 ± 1.424  kürzer/gleich/länger 8/0/52  p 5.2e-09  -> gegner
+    Zerlegung (gleiche Zeit): Neustarten -8.248, Vereinen +0.506; beste von k kürzer als die Suche 2, gleich 0, länger 58, Mittel -8.248 ± 1.378
+    beide am Bezug: 0; vereint strikt kürzer als beste Einzeltour: 44; länger: 0
+
+--- abstieg:5: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.03, Löser Median 0.11, größte 5.54
+    Kanten je Ort 1.60, Kanten der Bezugstour dabei 96.08 %, ganz dabei 2/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 3.324 %  größte 23.286 %  über 0,5 % auf 43
+    Lücke beste Einzeltour  Mittel 6.633 %  größte 33.602 %  über 0,5 % auf 59
+    Lücke Suche Zeit        Mittel 0.270 %  größte 2.560 %  über 0,5 % auf 7
+    Lücke Suche Züge        Mittel 1.336 %  größte 18.940 %  über 0,5 % auf 37
+    gegen beste Einzeltour                Median +2.150  Mittel +3.309 ± 0.559  kürzer/gleich/länger 57/3/0  p 1.4e-17  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median -0.949  Mittel -3.054 ± 0.635  kürzer/gleich/länger 6/1/53  p 1.8e-10  -> gegner
+    gegen eine Suche, gleiche Züge        Median -0.258  Mittel -1.987 ± 0.756  kürzer/gleich/länger 27/1/32  p 0.6  -> gegner
+    Zerlegung (gleiche Zeit): Neustarten -6.363, Vereinen +3.309; beste von k kürzer als die Suche 1, gleich 0, länger 59, Mittel -6.363 ± 0.924
+    beide am Bezug: 1; vereint strikt kürzer als beste Einzeltour: 57; länger: 0
+
+--- abstieg:10: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.06, Löser Median 0.19, größte 10.41
+    Kanten je Ort 1.87, Kanten der Bezugstour dabei 98.51 %, ganz dabei 9/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 0.749 %  größte 11.962 %  über 0,5 % auf 19
+    Lücke beste Einzeltour  Mittel 5.221 %  größte 22.666 %  über 0,5 % auf 59
+    Lücke Suche Zeit        Mittel 0.192 %  größte 2.538 %  über 0,5 % auf 4
+    Lücke Suche Züge        Mittel 0.476 %  größte 2.560 %  über 0,5 % auf 22
+    gegen beste Einzeltour                Median +2.557  Mittel +4.472 ± 0.613  kürzer/gleich/länger 59/1/0  p 3.5e-18  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median -0.092  Mittel -0.556 ± 0.225  kürzer/gleich/länger 14/5/41  p 0.00036  -> gegner
+    gegen eine Suche, gleiche Züge        Median +0.056  Mittel -0.273 ± 0.233  kürzer/gleich/länger 34/2/24  p 0.24  -> offen
+    Zerlegung (gleiche Zeit): Neustarten -5.028, Vereinen +4.472; beste von k kürzer als die Suche 1, gleich 0, länger 59, Mittel -5.028 ± 0.666
+    beide am Bezug: 4; vereint strikt kürzer als beste Einzeltour: 59; länger: 0
+
+--- kurz:2: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.08, Löser Median 0.01, größte 0.05
+    Kanten je Ort 1.15, Kanten der Bezugstour dabei 93.75 %, ganz dabei 10/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 0.370 %  größte 4.484 %  über 0,5 % auf 13
+    Lücke beste Einzeltour  Mittel 0.442 %  größte 4.538 %  über 0,5 % auf 16
+    Lücke Suche Zeit        Mittel 0.342 %  größte 2.560 %  über 0,5 % auf 10
+    Lücke Suche Züge        Mittel 0.361 %  größte 2.538 %  über 0,5 % auf 13
+    gegen beste Einzeltour                Median +0.004  Mittel +0.072 ± 0.015  kürzer/gleich/länger 32/28/0  p 4.7e-10  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median -0.003  Mittel -0.028 ± 0.075  kürzer/gleich/länger 21/8/31  p 0.21  -> offen
+    gegen eine Suche, gleiche Züge        Median +0.000  Mittel -0.009 ± 0.074  kürzer/gleich/länger 24/8/28  p 0.68  -> offen
+    Zerlegung (gleiche Zeit): Neustarten -0.099, Vereinen +0.072; beste von k kürzer als die Suche 17, gleich 6, länger 37, Mittel -0.099 ± 0.075
+    beide am Bezug: 4; vereint strikt kürzer als beste Einzeltour: 32; länger: 0
+
+--- kurz:5: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.20, Löser Median 0.03, größte 4.09
+    Kanten je Ort 1.33, Kanten der Bezugstour dabei 98.23 %, ganz dabei 23/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 0.140 %  größte 2.094 %  über 0,5 % auf 3
+    Lücke beste Einzeltour  Mittel 0.242 %  größte 2.170 %  über 0,5 % auf 5
+    Lücke Suche Zeit        Mittel 0.205 %  größte 2.538 %  über 0,5 % auf 5
+    Lücke Suche Züge        Mittel 0.227 %  größte 2.538 %  über 0,5 % auf 6
+    gegen beste Einzeltour                Median +0.058  Mittel +0.102 ± 0.017  kürzer/gleich/länger 42/18/0  p 4.5e-13  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.000  Mittel +0.065 ± 0.070  kürzer/gleich/länger 28/14/18  p 0.18  -> offen
+    gegen eine Suche, gleiche Züge        Median +0.009  Mittel +0.087 ± 0.069  kürzer/gleich/länger 33/14/13  p 0.0045  -> offen
+    Zerlegung (gleiche Zeit): Neustarten -0.037, Vereinen +0.102; beste von k kürzer als die Suche 14, gleich 13, länger 33, Mittel -0.037 ± 0.073
+    beide am Bezug: 9; vereint strikt kürzer als beste Einzeltour: 42; länger: 0
+
+--- kurz:10: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.41, Löser Median 0.06, größte 2.27
+    Kanten je Ort 1.44, Kanten der Bezugstour dabei 99.42 %, ganz dabei 39/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 0.034 %  größte 0.711 %  über 0,5 % auf 1
+    Lücke beste Einzeltour  Mittel 0.153 %  größte 0.711 %  über 0,5 % auf 2
+    Lücke Suche Zeit        Mittel 0.169 %  größte 2.538 %  über 0,5 % auf 4
+    Lücke Suche Züge        Mittel 0.183 %  größte 2.538 %  über 0,5 % auf 5
+    gegen beste Einzeltour                Median +0.078  Mittel +0.118 ± 0.018  kürzer/gleich/länger 44/16/0  p 1.1e-13  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.008  Mittel +0.134 ± 0.057  kürzer/gleich/länger 32/23/5  p 7.4e-06  -> vereinen
+    gegen eine Suche, gleiche Züge        Median +0.020  Mittel +0.149 ± 0.057  kürzer/gleich/länger 35/23/2  p 1e-08  -> vereinen
+    Zerlegung (gleiche Zeit): Neustarten +0.016, Vereinen +0.118; beste von k kürzer als die Suche 15, gleich 12, länger 33, Mittel +0.016 ± 0.061
+    beide am Bezug: 19; vereint strikt kürzer als beste Einzeltour: 44; länger: 0
+
+--- lang:2: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.36, Löser Median 0.01, größte 0.03
+    Kanten je Ort 1.10, Kanten der Bezugstour dabei 96.22 %, ganz dabei 23/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 1
+    Lücke vereint           Mittel 0.110 %  größte 1.962 %  über 0,5 % auf 3
+    Lücke beste Einzeltour  Mittel 0.127 %  größte 2.008 %  über 0,5 % auf 3
+    Lücke Suche Zeit        Mittel 0.198 %  größte 2.538 %  über 0,5 % auf 5
+    Lücke Suche Züge        Mittel 0.197 %  größte 2.538 %  über 0,5 % auf 5
+    gegen beste Einzeltour                Median +0.000  Mittel +0.018 ± 0.007  kürzer/gleich/länger 20/40/0  p 1.9e-06  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.000  Mittel +0.089 ± 0.051  kürzer/gleich/länger 28/17/15  p 0.066  -> offen
+    gegen eine Suche, gleiche Züge        Median +0.000  Mittel +0.087 ± 0.051  kürzer/gleich/länger 27/17/16  p 0.13  -> offen
+    Zerlegung (gleiche Zeit): Neustarten +0.071, Vereinen +0.018; beste von k kürzer als die Suche 24, gleich 14, länger 22, Mittel +0.071 ± 0.051
+    beide am Bezug: 13; vereint strikt kürzer als beste Einzeltour: 20; länger: 0
+
+--- lang:5: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 0.90, Löser Median 0.02, größte 0.21
+    Kanten je Ort 1.21, Kanten der Bezugstour dabei 98.77 %, ganz dabei 38/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 1
+    Lücke vereint           Mittel 0.018 %  größte 0.161 %  über 0,5 % auf 0
+    Lücke beste Einzeltour  Mittel 0.037 %  größte 0.270 %  über 0,5 % auf 0
+    Lücke Suche Zeit        Mittel 0.149 %  größte 2.538 %  über 0,5 % auf 3
+    Lücke Suche Züge        Mittel 0.151 %  größte 2.538 %  über 0,5 % auf 3
+    gegen beste Einzeltour                Median +0.000  Mittel +0.019 ± 0.005  kürzer/gleich/länger 21/39/0  p 9.5e-07  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.000  Mittel +0.131 ± 0.055  kürzer/gleich/länger 26/26/8  p 0.0029  -> vereinen
+    gegen eine Suche, gleiche Züge        Median +0.000  Mittel +0.133 ± 0.055  kürzer/gleich/länger 26/26/8  p 0.0029  -> vereinen
+    Zerlegung (gleiche Zeit): Neustarten +0.112, Vereinen +0.019; beste von k kürzer als die Suche 18, gleich 23, länger 19, Mittel +0.112 ± 0.055
+    beide am Bezug: 22; vereint strikt kürzer als beste Einzeltour: 21; länger: 0
+
+--- lang:10: Löser nicht fertig auf 0 von 60; Sekunden Touren Median 1.78, Löser Median 0.03, größte 2.02
+    Kanten je Ort 1.27, Kanten der Bezugstour dabei 99.38 %, ganz dabei 44/60
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 1
+    Lücke vereint           Mittel 0.009 %  größte 0.099 %  über 0,5 % auf 0
+    Lücke beste Einzeltour  Mittel 0.026 %  größte 0.214 %  über 0,5 % auf 0
+    Lücke Suche Zeit        Mittel 0.082 %  größte 1.894 %  über 0,5 % auf 2
+    Lücke Suche Züge        Mittel 0.083 %  größte 1.894 %  über 0,5 % auf 2
+    gegen beste Einzeltour                Median +0.000  Mittel +0.017 ± 0.005  kürzer/gleich/länger 23/37/0  p 2.4e-07  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.000  Mittel +0.074 ± 0.036  kürzer/gleich/länger 22/31/7  p 0.0081  -> vereinen
+    gegen eine Suche, gleiche Züge        Median +0.000  Mittel +0.074 ± 0.036  kürzer/gleich/länger 22/31/7  p 0.0081  -> vereinen
+    Zerlegung (gleiche Zeit): Neustarten +0.057, Vereinen +0.017; beste von k kürzer als die Suche 14, gleich 29, länger 17, Mittel +0.057 ± 0.036
+    beide am Bezug: 28; vereint strikt kürzer als beste Einzeltour: 23; länger: 0
+  Familie gleich      lang:10    Zeit: Median +0.000 Mittel +0.027 ± 0.027 2/8/2 | Züge: Median +0.000 Mittel +0.027 ± 0.027 2/8/2 | vereint Lücke 0.008 % Suche 0.035 %
+  Familie gleich      kurz:10    Zeit: Median +0.000 Mittel +0.052 ± 0.031 5/6/1 | Züge: Median +0.000 Mittel +0.076 ± 0.054 5/6/1 | vereint Lücke 0.012 % Suche 0.063 %
+  Familie gleich      abstieg:10 Zeit: Median -0.080 Mittel -0.111 ± 0.057 3/1/8 | Züge: Median +0.091 Mittel +0.167 ± 0.084 9/0/3 | vereint Lücke 0.152 % Suche 0.041 %
+  Familie gleich      abstieg:5  Zeit: Median -0.786 Mittel -0.659 ± 0.143 1/0/11 | Züge: Median -0.221 Mittel -0.196 ± 0.212 6/0/6 | vereint Lücke 0.762 % Suche 0.103 %
+  Familie cluster     lang:10    Zeit: Median +0.000 Mittel +0.278 ± 0.171 5/6/1 | Züge: Median +0.000 Mittel +0.278 ± 0.171 5/6/1 | vereint Lücke 0.010 % Suche 0.288 %
+  Familie cluster     kurz:10    Zeit: Median +0.008 Mittel +0.278 ± 0.171 6/6/0 | Züge: Median +0.008 Mittel +0.278 ± 0.171 6/6/0 | vereint Lücke 0.016 % Suche 0.295 %
+  Familie cluster     abstieg:10 Zeit: Median -0.061 Mittel -0.018 ± 0.215 2/2/8 | Züge: Median +0.033 Mittel +0.184 ± 0.210 6/2/4 | vereint Lücke 0.327 % Suche 0.309 %
+  Familie cluster     abstieg:5  Zeit: Median -0.949 Mittel -0.783 ± 0.270 1/1/10 | Züge: Median +0.153 Mittel +0.044 ± 0.307 7/0/5 | vereint Lücke 1.183 % Suche 0.400 %
+  Familie cluster_eng lang:10    Zeit: Median +0.002 Mittel +0.021 ± 0.014 6/4/2 | Züge: Median +0.002 Mittel +0.021 ± 0.014 6/4/2 | vereint Lücke 0.006 % Suche 0.026 %
+  Familie cluster_eng kurz:10    Zeit: Median +0.036 Mittel +0.087 ± 0.038 9/2/1 | Züge: Median +0.036 Mittel +0.090 ± 0.037 10/2/0 | vereint Lücke 0.009 % Suche 0.097 %
+  Familie cluster_eng abstieg:10 Zeit: Median -0.937 Mittel -1.007 ± 0.190 1/0/11 | Züge: Median -0.509 Mittel -0.654 ± 0.199 3/0/9 | vereint Lücke 1.246 % Suche 0.238 %
+  Familie cluster_eng abstieg:5  Zeit: Median -6.055 Mittel -6.724 ± 1.475 0/0/12 | Züge: Median -5.826 Mittel -5.415 ± 1.958 2/0/10 | vereint Lücke 7.184 % Suche 0.460 %
+  Familie gitter      lang:10    Zeit: Median +0.025 Mittel +0.042 ± 0.018 8/3/1 | Züge: Median +0.036 Mittel +0.045 ± 0.017 8/3/1 | vereint Lücke 0.021 % Suche 0.062 %
+  Familie gitter      kurz:10    Zeit: Median +0.068 Mittel +0.094 ± 0.046 10/0/2 | Züge: Median +0.094 Mittel +0.141 ± 0.039 12/0/0 | vereint Lücke 0.047 % Suche 0.141 %
+  Familie gitter      abstieg:10 Zeit: Median +0.057 Mittel +0.063 ± 0.040 6/1/5 | Züge: Median +0.472 Mittel +0.433 ± 0.068 12/0/0 | vereint Lücke 0.055 % Suche 0.118 %
+  Familie gitter      abstieg:5  Zeit: Median -0.196 Mittel -0.221 ± 0.069 3/0/9 | Züge: Median +0.348 Mittel +0.345 ± 0.066 10/1/1 | vereint Lücke 0.345 % Suche 0.124 %
+  Familie netz        lang:10    Zeit: Median +0.000 Mittel +0.000 ± 0.001 1/10/1 | Züge: Median +0.000 Mittel +0.000 ± 0.001 1/10/1 | vereint Lücke 0.000 % Suche 0.001 %
+  Familie netz        kurz:10    Zeit: Median +0.000 Mittel +0.160 ± 0.224 2/9/1 | Züge: Median +0.000 Mittel +0.160 ± 0.224 2/9/1 | vereint Lücke 0.087 % Suche 0.247 %
+  Familie netz        abstieg:10 Zeit: Median -0.821 Mittel -1.707 ± 1.023 2/1/9 | Züge: Median -0.719 Mittel -1.495 ± 1.063 4/0/8 | vereint Lücke 1.963 % Suche 0.256 %
+  Familie netz        abstieg:5  Zeit: Median -4.587 Mittel -6.883 ± 2.064 1/0/11 | Züge: Median -4.320 Mittel -4.714 ± 2.908 2/0/10 | vereint Lücke 7.144 % Suche 0.261 %
+
+=================== n = 500: 200 Karten, Zufalls-Seeds 102000 bis 102039, ohne bewiesenes Optimum: 200
+
+--- kurz:2: Löser nicht fertig auf 0 von 200; Sekunden Touren Median 0.27, Löser Median 0.11, größte 0.42
+    Kanten je Ort 1.20, Kanten der Bezugstour dabei 91.93 %, ganz dabei 0/200
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 0.862 %  größte 7.343 %  über 0,5 % auf 140
+    Lücke beste Einzeltour  Mittel 1.007 %  größte 7.352 %  über 0,5 % auf 163
+    Lücke Suche Zeit        Mittel 0.903 %  größte 11.753 %  über 0,5 % auf 112
+    Lücke Suche Züge        Mittel 1.092 %  größte 12.190 %  über 0,5 % auf 149
+    gegen beste Einzeltour                Median +0.103  Mittel +0.145 ± 0.012  kürzer/gleich/länger 173/27/0  p 1.7e-52  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median -0.131  Mittel +0.041 ± 0.126  kürzer/gleich/länger 72/0/128  p 9.1e-05  -> offen
+    gegen eine Suche, gleiche Züge        Median -0.015  Mittel +0.230 ± 0.125  kürzer/gleich/länger 98/0/102  p 0.83  -> offen
+    Zerlegung (gleiche Zeit): Neustarten -0.105, Vereinen +0.145; beste von k kürzer als die Suche 49, gleich 0, länger 151, Mittel -0.105 ± 0.125
+    beide am Bezug: 0; vereint strikt kürzer als beste Einzeltour: 173; länger: 0
+
+--- kurz:5: Löser nicht fertig auf 1 von 200; Sekunden Touren Median 0.69, Löser Median 0.44, größte 60.03
+    Kanten je Ort 1.43, Kanten der Bezugstour dabei 97.64 %, ganz dabei 4/200
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 0.272 %  größte 1.918 %  über 0,5 % auf 27
+    Lücke beste Einzeltour  Mittel 0.716 %  größte 2.442 %  über 0,5 % auf 146
+    Lücke Suche Zeit        Mittel 0.434 %  größte 6.909 %  über 0,5 % auf 38
+    Lücke Suche Züge        Mittel 0.595 %  größte 7.578 %  über 0,5 % auf 70
+    gegen beste Einzeltour                Median +0.453  Mittel +0.444 ± 0.016  kürzer/gleich/länger 199/1/0  p 2.5e-60  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.012  Mittel +0.161 ± 0.062  kürzer/gleich/länger 109/2/89  p 0.18  -> vereinen
+    gegen eine Suche, gleiche Züge        Median +0.157  Mittel +0.322 ± 0.068  kürzer/gleich/länger 156/0/44  p 6.8e-16  -> vereinen
+    Zerlegung (gleiche Zeit): Neustarten -0.282, Vereinen +0.444; beste von k kürzer als die Suche 19, gleich 0, länger 181, Mittel -0.282 ± 0.065
+    beide am Bezug: 0; vereint strikt kürzer als beste Einzeltour: 199; länger: 0
+
+--- kurz:10: Löser nicht fertig auf 6 von 200; Sekunden Touren Median 1.37, Löser Median 1.90, größte 60.02
+    Kanten je Ort 1.59, Kanten der Bezugstour dabei 99.26 %, ganz dabei 33/200
+    Bezugstour ganz dabei, aber vereint länger: 0; vereint = Bezugslänge ohne Bezugstour: 0
+    Lücke vereint           Mittel 0.088 %  größte 1.425 %  über 0,5 % auf 8
+    Lücke beste Einzeltour  Mittel 0.576 %  größte 1.852 %  über 0,5 % auf 123
+    Lücke Suche Zeit        Mittel 0.290 %  größte 6.854 %  über 0,5 % auf 23
+    Lücke Suche Züge        Mittel 0.397 %  größte 6.865 %  über 0,5 % auf 38
+    Lücke drei              Mittel 0.357 %  größte 6.305 %  über 0,5 % auf 34
+    Lücke quad              Mittel 0.370 %  größte 5.588 %  über 0,5 % auf 36
+    gegen beste Einzeltour                Median +0.518  Mittel +0.488 ± 0.019  kürzer/gleich/länger 193/7/0  p 1.6e-58  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.065  Mittel +0.202 ± 0.051  kürzer/gleich/länger 153/4/43  p 1.2e-15  -> vereinen
+    gegen eine Suche, gleiche Züge        Median +0.173  Mittel +0.309 ± 0.051  kürzer/gleich/länger 176/1/23  p 2.2e-30  -> vereinen
+    gegen drei Suchen, gleiche Züge       Median +0.205  Mittel +0.269 ± 0.036  kürzer/gleich/länger 184/3/13  p 7.7e-40  -> vereinen
+    gegen Quadranten-Liste, gleiche Züge  Median +0.141  Mittel +0.281 ± 0.046  kürzer/gleich/länger 173/2/25  p 2e-28  -> vereinen
+    Zerlegung (gleiche Zeit): Neustarten -0.286, Vereinen +0.488; beste von k kürzer als die Suche 20, gleich 1, länger 179, Mittel -0.286 ± 0.053
+    beide am Bezug: 3; vereint strikt kürzer als beste Einzeltour: 193; länger: 0
+
+--- lang:2: Löser nicht fertig auf 0 von 200; Sekunden Touren Median 1.19, Löser Median 0.08, größte 0.23
+    Kanten je Ort 1.15, Kanten der Bezugstour dabei 94.10 %, ganz dabei 3/200
+    Bezugstour ganz dabei, aber vereint länger: 1; vereint = Bezugslänge ohne Bezugstour: 1
+    Lücke vereint           Mittel 0.310 %  größte 3.190 %  über 0,5 % auf 27
+    Lücke beste Einzeltour  Mittel 0.365 %  größte 3.219 %  über 0,5 % auf 34
+    Lücke Suche Zeit        Mittel 0.451 %  größte 6.865 %  über 0,5 % auf 41
+    Lücke Suche Züge        Mittel 0.456 %  größte 6.865 %  über 0,5 % auf 45
+    gegen beste Einzeltour                Median +0.039  Mittel +0.055 ± 0.005  kürzer/gleich/länger 160/40/0  p 1.4e-48  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.009  Mittel +0.141 ± 0.060  kürzer/gleich/länger 106/2/92  p 0.36  -> vereinen
+    gegen eine Suche, gleiche Züge        Median +0.015  Mittel +0.146 ± 0.061  kürzer/gleich/länger 108/2/90  p 0.23  -> vereinen
+    Zerlegung (gleiche Zeit): Neustarten +0.086, Vereinen +0.055; beste von k kürzer als die Suche 79, gleich 1, länger 120, Mittel +0.086 ± 0.060
+    beide am Bezug: 1; vereint strikt kürzer als beste Einzeltour: 160; länger: 0
+
+--- lang:5: Löser nicht fertig auf 0 von 200; Sekunden Touren Median 2.98, Löser Median 0.26, größte 11.34
+    Kanten je Ort 1.33, Kanten der Bezugstour dabei 98.54 %, ganz dabei 19/200
+    Bezugstour ganz dabei, aber vereint länger: 1; vereint = Bezugslänge ohne Bezugstour: 2
+    Lücke vereint           Mittel 0.089 %  größte 1.552 %  über 0,5 % auf 3
+    Lücke beste Einzeltour  Mittel 0.232 %  größte 1.552 %  über 0,5 % auf 11
+    Lücke Suche Zeit        Mittel 0.271 %  größte 3.677 %  über 0,5 % auf 22
+    Lücke Suche Züge        Mittel 0.283 %  größte 3.686 %  über 0,5 % auf 24
+    gegen beste Einzeltour                Median +0.117  Mittel +0.143 ± 0.008  kürzer/gleich/länger 196/4/0  p 2e-59  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.054  Mittel +0.181 ± 0.033  kürzer/gleich/länger 157/8/35  p 1.2e-19  -> vereinen
+    gegen eine Suche, gleiche Züge        Median +0.070  Mittel +0.194 ± 0.033  kürzer/gleich/länger 165/8/27  p 2.3e-25  -> vereinen
+    Zerlegung (gleiche Zeit): Neustarten +0.038, Vereinen +0.143; beste von k kürzer als die Suche 66, gleich 4, länger 130, Mittel +0.038 ± 0.035
+    beide am Bezug: 3; vereint strikt kürzer als beste Einzeltour: 196; länger: 0
+
+--- lang:10: Löser nicht fertig auf 0 von 200; Sekunden Touren Median 5.97, Löser Median 0.59, größte 57.58
+    Kanten je Ort 1.44, Kanten der Bezugstour dabei 99.62 %, ganz dabei 94/200
+    Bezugstour ganz dabei, aber vereint länger: 1; vereint = Bezugslänge ohne Bezugstour: 2
+    Lücke vereint           Mittel 0.023 %  größte 0.295 %  über 0,5 % auf 0
+    Lücke beste Einzeltour  Mittel 0.170 %  größte 0.477 %  über 0,5 % auf 0
+    Lücke Suche Zeit        Mittel 0.213 %  größte 3.669 %  über 0,5 % auf 16
+    Lücke Suche Züge        Mittel 0.230 %  größte 3.669 %  über 0,5 % auf 18
+    Lücke drei              Mittel 0.126 %  größte 1.401 %  über 0,5 % auf 3
+    Lücke quad              Mittel 0.208 %  größte 3.718 %  über 0,5 % auf 14
+    gegen beste Einzeltour                Median +0.130  Mittel +0.147 ± 0.008  kürzer/gleich/länger 198/2/0  p 5e-60  -> vereinen
+    gegen eine Suche, gleiche Zeit        Median +0.055  Mittel +0.190 ± 0.032  kürzer/gleich/länger 169/11/20  p 1.4e-30  -> vereinen
+    gegen eine Suche, gleiche Züge        Median +0.078  Mittel +0.207 ± 0.032  kürzer/gleich/länger 174/11/15  p 1.7e-35  -> vereinen
+    gegen drei Suchen, gleiche Züge       Median +0.068  Mittel +0.103 ± 0.010  kürzer/gleich/länger 172/12/16  p 3.4e-34  -> vereinen
+    gegen Quadranten-Liste, gleiche Züge  Median +0.053  Mittel +0.186 ± 0.032  kürzer/gleich/länger 167/13/20  p 4.5e-30  -> vereinen
+    Zerlegung (gleiche Zeit): Neustarten +0.043, Vereinen +0.147; beste von k kürzer als die Suche 60, gleich 6, länger 134, Mittel +0.043 ± 0.034
+    beide am Bezug: 11; vereint strikt kürzer als beste Einzeltour: 198; länger: 0
+  Familie gleich      lang:10    Zeit: Median +0.105 Mittel +0.137 ± 0.022 34/4/2 | Züge: Median +0.105 Mittel +0.152 ± 0.024 34/4/2 | vereint Lücke 0.027 % Suche 0.165 %
+  Familie gleich      kurz:10    Zeit: Median +0.072 Mittel +0.112 ± 0.030 27/1/12 | Züge: Median +0.255 Mittel +0.259 ± 0.031 37/0/3 | vereint Lücke 0.082 % Suche 0.194 %
+  Familie cluster     lang:10    Zeit: Median +0.113 Mittel +0.180 ± 0.036 33/1/6 | Züge: Median +0.113 Mittel +0.192 ± 0.038 33/1/6 | vereint Lücke 0.038 % Suche 0.218 %
+  Familie cluster     kurz:10    Zeit: Median +0.143 Mittel +0.225 ± 0.047 32/1/7 | Züge: Median +0.244 Mittel +0.324 ± 0.057 35/0/5 | vereint Lücke 0.079 % Suche 0.304 %
+  Familie cluster_eng lang:10    Zeit: Median +0.043 Mittel +0.238 ± 0.090 37/1/2 | Züge: Median +0.043 Mittel +0.238 ± 0.090 37/1/2 | vereint Lücke 0.013 % Suche 0.251 %
+  Familie cluster_eng kurz:10    Zeit: Median +0.065 Mittel +0.426 ± 0.189 34/0/6 | Züge: Median +0.108 Mittel +0.477 ± 0.190 35/0/5 | vereint Lücke 0.039 % Suche 0.464 %
+  Familie gitter      lang:10    Zeit: Median +0.070 Mittel +0.087 ± 0.016 34/0/6 | Züge: Median +0.123 Mittel +0.143 ± 0.017 38/0/2 | vereint Lücke 0.027 % Suche 0.114 %
+  Familie gitter      kurz:10    Zeit: Median +0.040 Mittel -0.033 ± 0.047 29/0/11 | Züge: Median +0.220 Mittel +0.180 ± 0.042 34/0/6 | vereint Lücke 0.141 % Suche 0.108 %
+  Familie netz        lang:10    Zeit: Median +0.011 Mittel +0.309 ± 0.125 31/5/4 | Züge: Median +0.011 Mittel +0.309 ± 0.125 32/5/3 | vereint Lücke 0.008 % Suche 0.316 %
+  Familie netz        kurz:10    Zeit: Median +0.038 Mittel +0.280 ± 0.149 31/2/7 | Züge: Median +0.043 Mittel +0.305 ± 0.148 35/1/4 | vereint Lücke 0.100 % Suche 0.381 %
+
+URTEIL nach tools/tvr_regel_gross.md (200 Karten): A gesichert
+  drei_zuege: Mittel +0.103 ± 0.010; über 2 SE: True; unter der Hälfte von 0.207: True
+  quad_zuege: Mittel +0.186 ± 0.032; über 2 SE: True; unter der Hälfte von 0.207: False

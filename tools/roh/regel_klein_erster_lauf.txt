@@ -1,0 +1,22 @@
+
+tools/roh/n100.jsonl: n = 100, 60 Karten, Zufalls-Seeds 100000 bis 100011
+  abstieg:2   Zeit -5.570 ± 1.232 (1/2/57)  Züge -4.391 ± 1.122 (12/1/47)  -> gegner
+  abstieg:5   Zeit -1.357 ± 0.468 (10/7/43)  Züge -0.864 ± 0.368 (22/8/30)  -> gegner
+  abstieg:10  Zeit -0.169 ± 0.184 (18/21/21)  Züge -0.033 ± 0.186 (29/14/17)  -> nicht gesichert
+  kurz:2      Zeit -0.021 ± 0.115 (17/26/17)  Züge +0.055 ± 0.120 (23/22/15)  -> nicht gesichert
+  kurz:5      Zeit +0.139 ± 0.061 (16/37/7)  Züge +0.149 ± 0.062 (17/36/7)  -> vereinen
+  kurz:10     Zeit +0.079 ± 0.044 (9/49/2)  Züge +0.079 ± 0.044 (10/48/2)  -> nicht gesichert
+  lang:2      Zeit +0.028 ± 0.018 (10/43/7)  Züge +0.028 ± 0.018 (10/43/7)  -> nicht gesichert
+  lang:5      Zeit +0.068 ± 0.044 (10/47/3)  Züge +0.068 ± 0.044 (10/47/3)  -> nicht gesichert
+  lang:10     Zeit +0.026 ± 0.015 (8/51/1)  Züge +0.025 ± 0.015 (7/52/1)  -> nicht gesichert
+
+tools/roh/n200.jsonl: n = 200, 60 Karten, Zufalls-Seeds 100000 bis 100011
+  abstieg:2   Zeit -7.742 ± 1.391 (2/0/58)  Züge -6.199 ± 1.424 (8/0/52)  -> gegner
+  abstieg:5   Zeit -3.054 ± 0.635 (6/1/53)  Züge -1.987 ± 0.756 (27/1/32)  -> gegner
+  abstieg:10  Zeit -0.556 ± 0.225 (14/5/41)  Züge -0.273 ± 0.233 (34/2/24)  -> nicht gesichert
+  kurz:2      Zeit -0.028 ± 0.075 (21/8/31)  Züge -0.009 ± 0.074 (24/8/28)  -> nicht gesichert
+  kurz:5      Zeit +0.065 ± 0.070 (28/14/18)  Züge +0.087 ± 0.069 (33/14/13)  -> nicht gesichert
+  kurz:10     Zeit +0.134 ± 0.057 (32/23/5)  Züge +0.149 ± 0.057 (35/23/2)  -> vereinen
+  lang:2      Zeit +0.089 ± 0.051 (28/17/15)  Züge +0.087 ± 0.051 (27/17/16)  -> nicht gesichert
+  lang:5      Zeit +0.131 ± 0.055 (26/26/8)  Züge +0.133 ± 0.055 (26/26/8)  -> vereinen
+  lang:10     Zeit +0.074 ± 0.036 (22/31/7)  Züge +0.074 ± 0.036 (22/31/7)  -> vereinen

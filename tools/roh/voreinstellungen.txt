@@ -1,0 +1,7 @@
+p1 {'seed': 8, 'gewinn': 0.077, 'kanten': 284, 'in_allen': 125, 'karten': 30, 'kuerzer': 20, 'gleich': 10, 'nicht_bewiesen': 0, 'median': 0.0672}
+p2 {'seed': 1, 'karten': 30, 'gleich': 30, 'kanten': 100, 'in_allen': 100}
+p3 {'seed': 10, 'gewinn': 0.8622, 'kanten': 182, 'in_allen': 48, 'karten': 30, 'kuerzer': 28, 'gleich': 2, 'nicht_bewiesen': 0, 'median': 0.7821}
+p4 {'seed': 13, 'gewinn': 0.1139, 'kanten': 282, 'in_allen': 133, 'karten': 30, 'kuerzer': 28, 'gleich': 2, 'nicht_bewiesen': 0, 'median': 0.1167}
+e2 {'seed': 8, 'ueber': 0.2783, 'fehlen': 11, 'kanten': 128, 'karten': 40, 'median_laenger': 0.2693, 'alle_dabei': 24, 'gleich_lang': 0, 'laenger': 16, 'offen': 0}
+e4 {'seed': 40, 'zutat': 2.6506, 'vereint': 2.4258, 'suche': 0.0525, 'karten': 40, 'suche_kuerzer': 28, 'gleich': 0, 'suche_laenger': 12}
+geschrieben: data\tvr_voreinstellungen.json

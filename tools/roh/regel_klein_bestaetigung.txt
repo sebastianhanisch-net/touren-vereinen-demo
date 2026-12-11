@@ -1,0 +1,12 @@
+
+tools/roh/bestaetigung_n100.jsonl: n = 100, 60 Karten, Zufalls-Seeds 100500 bis 100511
+  abstieg:2   Zeit -5.077 ± 1.150 (4/4/52)  Züge -3.460 ± 1.173 (18/3/39)  -> gegner
+  abstieg:5   Zeit -2.055 ± 0.818 (7/11/42)  Züge -1.380 ± 0.873 (24/7/29)  -> nicht gesichert
+  kurz:5      Zeit +0.065 ± 0.041 (16/38/6)  Züge +0.065 ± 0.041 (17/37/6)  -> nicht gesichert
+
+tools/roh/bestaetigung_n200.jsonl: n = 200, 60 Karten, Zufalls-Seeds 100500 bis 100511
+  abstieg:2   Zeit -7.279 ± 1.355 (2/0/58)  Züge -5.754 ± 1.356 (9/0/51)  -> gegner
+  abstieg:5   Zeit -1.997 ± 0.416 (8/1/51)  Züge -0.848 ± 0.412 (25/2/33)  -> gegner
+  kurz:10     Zeit +0.223 ± 0.088 (30/19/11)  Züge +0.234 ± 0.088 (31/19/10)  -> vereinen
+  lang:5      Zeit +0.215 ± 0.088 (19/31/10)  Züge +0.216 ± 0.088 (19/31/10)  -> vereinen
+  lang:10     Zeit +0.157 ± 0.072 (17/38/5)  Züge +0.157 ± 0.072 (17/38/5)  -> vereinen
