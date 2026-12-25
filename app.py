@@ -444,8 +444,8 @@ st.markdown(
 | Annahme | Was passiert, wenn sie nicht gilt | Wer setzt an |
 |---|---|---|
 | **Die Zutaten sind gut** | Aus wenigen schlechten Touren kommt weniger als aus längerem Suchen (Experiment 4). | bessere Zutaten; Kandidatenlisten aus Regeln statt aus Touren (Demo „Welche Nachbarn muss man kennen?“) |
-| **Der exakte Löser wird fertig** | Auf vielen Kanten dauert er; dann bleibt nur die beste Einzeltour. | *Partition Crossover* zerlegt die Vereinigung zweier Touren in unabhängige Teile (hier nicht gemessen). Wie Branch and Cut beweist, zeigt die Demo „Das Optimum beweisen“. |
-| **Der Gegner ist eine einfache Suche** | Stärkere Gegner holen bei gleich vielen Zügen einen Teil des Vorsprungs auf. | sehr starke Verfahren wie LKH und den genetischen Algorithmus mit *Edge Assembly Crossover* (EAX); beide hier nicht gemessen |
+| **Der exakte Löser wird fertig** | Auf vielen Kanten dauert er; dann bleibt nur die beste Einzeltour. | Wie Branch and Cut beweist, zeigt die Demo „Das Optimum beweisen“. |
+| **Der Gegner ist eine einfache Suche** | Stärkere Gegner holen bei gleich vielen Zügen einen Teil des Vorsprungs auf. | Verfahren wie LKH und der genetische Algorithmus mit *Edge Assembly Crossover* (EAX); beide hier nicht gemessen |
 | **Suche in Python, Löser kompiliert** | Mit einer kompilierten Suche wäre der Löser im Verhältnis teurer, der Vergleich bei gleicher Zeit anders (nicht gemessen). | – |
 | **Erfundene Karten, Luftlinie, beide Richtungen gleich lang** | Über echte Straßennetze mit Einbahnstraßen sagt die Messung nichts. | – |
 """
@@ -461,7 +461,7 @@ Zutaten und für den Gegner.
 **Grenzen.** Der Satz „bei 500 Orten gewinnt das Vereinen meist“ gilt für 10 Touren aus langer Suche gegen eine einzige Suche. Bei 200 Orten
 ist ein Vorsprung im Mittel gesichert für 10 Touren (kurze oder lange Suche) und für 5 aus langer Suche, bei 100 Orten für keine Auswahl.
 Über 500 Orte hinaus ist nichts gemessen. Bei 500 Orten ist der Bezug die beste bekannte Tour (oft die vereinte selbst), nicht die bewiesene
-kürzeste. Mit sehr starken Verfahren (LKH, EAX) wurde nicht verglichen.
+kürzeste. Mit LKH und dem genetischen Algorithmus EAX wurde nicht verglichen.
 
 **Bekannte Probleme und Unsicherheiten.** „Gleiche Zeit“ wurde als Laufzeit auf einem Rechner gemessen, auf dem andere Arbeit lief; auf
 anderer Hardware verschiebt sich diese Zahl. Die Zählung „gleiche Züge“ ist wiederholbar; ob der Löser in seiner Zeitgrenze fertig wird,
@@ -508,11 +508,9 @@ kürzeste Zutat. Und wenn eine kürzeste Rundreise ganz in $U$ liegt, hat die ve
         """
 mit $L$ als Tourlänge und dem Bezug = kürzeste Rundreise, falls bewiesen, sonst beste bekannte Tour.
 
-**Literatur** (hier nur nach Suchtreffern genannt, nicht im Original gelesen): W. Cook, P. Seymour, *Tour Merging via Branch-Decomposition*,
-INFORMS Journal on Computing 15(3), 2003 (löst auf der Vereinigung mit dynamischer Programmierung über eine Zweigzerlegung; diese Demo löst
-mit einem ganzzahligen Programm). D. Whitley, D. Hains, A. Howe, *Tunneling between optima: partition crossover for the traveling salesman
-problem*, GECCO 2009. Y. Nagata, S. Kobayashi, *A Powerful Genetic Algorithm Using Edge Assembly Crossover for the Traveling Salesman
-Problem*, INFORMS Journal on Computing 25(2), 2013.
+**Literatur.** W. Cook, P. Seymour, *Tour Merging via Branch-Decomposition*, INFORMS Journal on Computing 15(3), 2003, S. 233–248: löst
+auf der Vereinigung mit dynamischer Programmierung über eine Zweigzerlegung (diese Demo mit einem ganzzahligen Programm) und vergleicht die
+vereinte Tour mit der besten der Zutaten, nicht mit einer längeren Suche.
 """
     )
 

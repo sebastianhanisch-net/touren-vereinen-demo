@@ -162,7 +162,7 @@ bleibt der Fehler. Geprüft durch Aufzählen aller 2520 Rundreisen (`tests/test_
 * Der Vorsprung ist klein. Bei 500 Orten und 10 Touren aus langer Suche liegt er im Median unter einem Zehntel Prozent.
 * **„Gleiche Zeit“ hängt an dieser Umsetzung:** Die Suche läuft in Python, der Löser ist kompiliert. Mit einer kompilierten Suche wäre der
   Löser im Verhältnis teurer. Nicht gemessen.
-* Die Gegner sind einfach. Sehr starke Verfahren (LKH, der genetische Algorithmus mit Edge Assembly Crossover) wurden nicht gemessen; das
+* Die Gegner sind einfach. LKH und der genetische Algorithmus mit Edge Assembly Crossover wurden nicht gemessen; das
   Vereinen selbst bekam auch keine Quadranten-Liste.
 * Bei 500 Orten ist keine kürzeste Rundreise bewiesen; der Bezug ist die beste bekannte Tour, oft die vereinte selbst. Darum gibt es dort
   keine Zahl dazu, wie viele ihrer Kanten dabei sind.
@@ -217,8 +217,10 @@ Der Bauplan beruhte auf einer Vormessung mit anderem Zufallsgenerator. Mit den M
 
 ## Bewusst nicht umgesetzt
 
-* *Partition Crossover* (zerlegt die Vereinigung zweier Touren in unabhängige Teile) und Edge Assembly Crossover: nur benannt.
-* Tour Merging nach Cook und Seymour löst auf der Vereinigung mit einer Zweigzerlegung; hier ein ganzzahliges Programm.
+* *Partition Crossover* und *Edge Assembly Crossover*: nur benannt.
+* Tour Merging nach Cook und Seymour (*Tour Merging via Branch-Decomposition*, INFORMS Journal on Computing 15(3), 2003) löst auf der
+  Vereinigung mit einer Zweigzerlegung; hier ein ganzzahliges Programm. Verglichen wird dort mit der besten der Zutaten, nicht mit einer
+  längeren Suche.
 * Wie Branch and Cut beweist, zeigt die Demo „Das Optimum beweisen“; Kandidatenkanten aus Regeln statt aus fertigen Touren die Demo
   „Welche Nachbarn muss man kennen?“.
 * Verwandte Demos des Portfolios: `trichter-demo` und `hill-climbing-demo` zeigen, dass gute Touren sich ähneln; `genetic-algorithm-demo`
