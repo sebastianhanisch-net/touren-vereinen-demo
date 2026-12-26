@@ -99,6 +99,19 @@ ordentliche Touren; bei vielen Orten aber selten zweimal dieselbe. **Vereinen** 
 übereinander und sucht die kürzeste Rundreise, die **nur ihre Kanten** benutzt. Eine **Kante** ist die direkte Verbindung zweier Orte.
 """
 )
+
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/aus-zehn-touren-eine-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Eine Rundreise besucht jeden Ort einmal und kehrt zum Start zurück. Gute Suchverfahren finden schnell ordentliche Rundreisen, aber bei vielen Orten selten zweimal dieselbe. Statt eine auszuwählen, legt man mehrere übereinander und sucht die kürzeste Rundreise, die nur Verbindungen aus diesen Vorschlägen benutzt.
+
+Länger als der beste Vorschlag wird das Ergebnis nie, das ist eingebaut. Der faire Gegner ist deshalb eine einzige Suche, die genauso lange rechnen darf. Bei 500 Orten und zehn guten Vorschlägen gewinnt das Zusammensetzen meist, aber nur knapp. Mit wenigen schlechten Vorschlägen verliert es. Alle Karten sind erfunden.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/aus-zehn-touren-eine-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 st.markdown(
     f"""
 **Legt man 10 gute Rundreisen übereinander und sucht die kürzeste Rundreise nur auf ihren Kanten, ist das Ergebnis nie länger als die beste
@@ -471,6 +484,28 @@ App das und zeigt die beste Einzeltour.
     )
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/aus-zehn-touren-eine-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind Orte mit Abständen und mehrere fertige Rundreisen. Gesucht ist die kürzeste Rundreise, die nur Kanten benutzt, die in mindestens einer davon vorkommen.
+
+| Symbol | Bedeutung |
+|---|---|
+| $V$, $n$ | Menge der Orte und ihre Anzahl |
+| $d_e$ | Abstand der Kante $e$ (aufgerundete Luftlinie) |
+| $T_1, \dots, T_k$ | die $k$ Zutaten-Touren |
+| $E(T_i)$ | Kanten der Tour $T_i$ |
+| $U$ | Vereinigung der Kanten aller Zutaten |
+| $x_e$ | 1, wenn die gesuchte Rundreise die Kante $e$ benutzt, sonst 0 |
+| $\delta(v)$ | Kanten aus $U$ am Ort $v$ |
+| $E(S)$ | Kanten aus $U$ mit beiden Enden in der Ortsmenge $S$ |
+| $\Delta$ | Vorsprung der vereinten Tour gegenüber einem Gegner in Prozentpunkten |
+| $L$ | Länge einer Tour |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/aus-zehn-touren-eine-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Lesehilfe.** Gegeben sind Orte mit Abständen und $k$ fertige Rundreisen. Gesucht ist die kürzeste Rundreise, die nur Kanten benutzt, die in
